@@ -1,13 +1,13 @@
 # Whoop Recovery Score Prediction using Random Forests
 
 ## Project Overview
-Developed a machine learning model to predict recovery scores from physiological metrics collected via Whoop fitness tracker. The tuned model achieved R² = 0.663 using Random Forest regression on 18 biometric features.
+Developed a machine learning model to predict recovery scores from physiological metrics collected from a WHOOP fitness tracker. The tuned Random Forest Regression model achieved R² = 0.663 on 18 biometric features
 
 ## Key Findings
 - **Heart Rate Variability (HRV) is the dominant predictor** (79.7% feature importance)
 - Sleep metrics collectively contribute ~6% to predictions
 - Model identifies HRV as primary recovery indicator, aligning with exercise physiology research
-- Model predicts Recovery score with average error
+- Model predicts Recovery score with an average error of 9%
 
 ## Visualizations
 
